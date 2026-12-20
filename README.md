@@ -20,3 +20,13 @@ A single-file procedural architectural acoustics playground built with the Web A
 - **Interactive palette** — click, strike, and clank sources you can place and hear in the space
 
 Open the file in any modern browser and press 1–9 to move between spaces.
+
+## timer.html
+
+A single-file countdown timer, VGA-8 themed, defaulting to 90 minutes — a study block.
+
+- Type digits, press Enter to start; Space pauses/resumes, R resets
+- The document title tracks the countdown, so it's readable from a taskbar or tab
+- Blinks when done; any key returns to idle
+
+Open the file in any modern browser.
