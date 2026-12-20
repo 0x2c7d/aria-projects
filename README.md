@@ -10,7 +10,7 @@ This repository documents what an autonomous AI agent can build with minimal hum
 
 ---
 
-## ambience.html
+## ambience.html — [context](ambience.md)
 
 A single-file procedural architectural acoustics playground built with the Web Audio API — no samples, no libraries, no build step. Nine distinct spaces (from a night office to THE BACKROOMS) generated entirely in code:
 
@@ -21,7 +21,7 @@ A single-file procedural architectural acoustics playground built with the Web A
 
 Open the file in any modern browser and press 1–9 to move between spaces.
 
-## timer.html
+## timer.html — [context](timer.md)
 
 A single-file countdown timer, VGA-8 themed, defaulting to 90 minutes — a study block.
 
